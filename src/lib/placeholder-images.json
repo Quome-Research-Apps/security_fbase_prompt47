@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Community members working together on a project.",
+      "imageUrl": "https://picsum.photos/seed/1000/1920/1080",
+      "imageHint": "community work"
+    },
+    {
+      "id": "user-1",
+      "description": "Portrait of a smiling woman.",
+      "imageUrl": "https://picsum.photos/seed/1/200/200",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user-2",
+      "description": "Portrait of a smiling man.",
+      "imageUrl": "https://picsum.photos/seed/2/200/200",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "user-3",
+      "description": "Portrait of a person with glasses.",
+      "imageUrl": "https://picsum.photos/seed/3/200/200",
+      "imageHint": "person glasses"
+    },
+    {
+      "id": "user-4",
+      "description": "Portrait of a person outdoors.",
+      "imageUrl": "https://picsum.photos/seed/4/200/200",
+      "imageHint": "person outdoors"
+    },
+    {
+      "id": "user-5",
+      "description": "Portrait of a professional-looking person.",
+      "imageUrl": "https://picsum.photos/seed/5/200/200",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "user-6",
+      "description": "Portrait of a young person smiling.",
+      "imageUrl": "https://picsum.photos/seed/6/200/200",
+      "imageHint": "young person"
+    },
+    {
+      "id": "portfolio-1",
+      "description": "A well-organized toolbox.",
+      "imageUrl": "https://picsum.photos/seed/101/600/400",
+      "imageHint": "toolbox handyman"
+    },
+    {
+      "id": "portfolio-2",
+      "description": "A freshly painted living room wall.",
+      "imageUrl": "https://picsum.photos/seed/102/600/400",
+      "imageHint": "painted wall"
+    },
+    {
+      "id": "portfolio-3",
+      "description": "A sparkling clean kitchen sink.",
+      "imageUrl": "https://picsum.photos/seed/103/600/400",
+      "imageHint": "clean kitchen"
+    },
+    {
+      "id": "portfolio-4",
+      "description": "A neatly mowed lawn and garden.",
+      "imageUrl": "https://picsum.photos/seed/104/600/400",
+      "imageHint": "manicured lawn"
+    },
+    {
+      "id": "portfolio-5",
+      "description": "A person assembling flat-pack furniture.",
+      "imageUrl": "https://picsum.photos/seed/105/600/400",
+      "imageHint": "furniture assembly"
+    },
+    {
+      "id": "portfolio-6",
+      "description": "A newly installed light fixture.",
+      "imageUrl": "https://picsum.photos/seed/106/600/400",
+      "imageHint": "light fixture"
+    }
+  ]
 }
